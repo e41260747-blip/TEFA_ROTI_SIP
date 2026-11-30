@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - TEFA BAKERY</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-krem-hero d-flex flex-column min-vh-100">
+
+  <!-- NAVBAR -->
+  <header class="nav-utama sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 m-0" href="dashboard.html" aria-label="TEFA Bakery">
+          <img src="gambar/logo-polije.png" alt="Logo Polije" class="logo-header">
+          <img src="gambar/logo-jti.png" alt="Logo JTI" class="logo-header">
+          <span class="logo-sip"><img src="gambar/logo-sip.png" alt="Logo SIP"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama" aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="profil.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="barang.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1">
+
+    <section class="page-hero text-center py-5 px-3">
+      <div class="container">
+        <h1 class="judul-hero mb-2">Produk</h1>
+        <p class="deskripsi-hero mx-auto mb-0">Nikmati produk segar setiap hari, dibuat dari bahan berkualitas oleh mahasiswa TEFA.</p>
+      </div>
+    </section>
+
+    <section class="container pt-4">
+      <div id="filter-sub" class="chip-wrap mb-4" role="tablist" aria-label="Jenis roti"></div>
+      <div class="row g-3" id="grid-produk" data-mode="katalog"></div>
+    </section>
+
+    <section id="paket-snackbox" class="container mt-5">
+      <div class="mb-3">
+        <h2 class="bagian-judul mb-1">Paket Snack Box</h2>
+        <p class="mb-0 kontak-kecil">Pilihan paket untuk acara organisasi dan kegiatan kampus. Harga per box tertera di setiap paket.</p>
+      </div>
+      <div class="row g-3" id="grid-paket"></div>
+    </section>
+
+    <section class="container mt-5">
+      <div class="cta-kotak text-center">
+        <h2 class="fw-bold mb-2">Temukan Yang Anda Cari?</h2>
+        <p class="mb-3">Butuh pesanan khusus atau dalam jumlah besar? Hubungi kami, dengan senang hati kami bantu.</p>
+        <a href="tentang-kami.html" class="btn btn-light rounded-pill px-4 fw-semibold">Hubungi Kami</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-tefa pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h3 class="h5 fw-bold footer-judul">Tefa Bakery &amp; Coffee</h3>
+          <p>Membangun inovasi bakery bersama generasi muda dengan kualitas terbaik</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 fw-bold footer-judul">Tautan Cepat</h3>
+          <ul class="list-unstyled mb-0">
+            <li><a href="dashboard.html">Beranda</a></li>
+            <li><a href="profil.html">Tentang</a></li>
+            <li><a href="barang.html">Produk</a></li>
+            <li><a href="tentang-kami.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="h6 fw-bold footer-judul">Jam Operasional</h3>
+          <p class="mb-0">Senin &ndash; Jumat<br>08.00 &ndash; 16.00 WIB<br>Sabtu &amp; Minggu tutup</p>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="h6 fw-bold footer-judul">Hubungi Kami</h3>
+          <p>Jl. Tawang Mangu No. 68, Pintu Masuk Belakang Polije</p>
+          <ul class="list-unstyled mb-0">
+            <li><a href="https://www.instagram.com/tefasippolije" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=6282333497811" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.facebook.com/tefa.sip" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-garis">
+      <p class="text-center mb-0 kontak-kecil">&copy; 2026 TEFA Bakery &amp; Coffee. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <a href="layanan.html" class="fab-keranjang" aria-label="Lihat keranjang">Keranjang <span class="badge-keranjang js-cart-count" hidden>0</span></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="produk.js"></script>
+  <script src="pesan.js"></script>
+</body>
+</html>
