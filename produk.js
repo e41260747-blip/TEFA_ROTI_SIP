@@ -3,21 +3,21 @@
 
 // Foto diambil dari web TEFA. Agar bisa dipakai offline, unduh fotonya ke folder
 // gambar/produk/ lalu ganti FOTO_BASE menjadi "gambar/produk/".
-const FOTO_BASE = "https://tefa-bakery-and-coffee.vercel.app/assets/asset_tefa/";
+const FOTO_BASE = "gambar/produk/";  // folder foto produk (offline)
 
 const PRODUK = [
-  { id:"pisang-coklat", nama:"Roti Pisang Coklat", sub:"Roti Manis", harga:5000, rating:4.9, foto:"Roti Manis isi Pisang Coklat.jpg", desc:"Perpaduan pisang manis dan cokelat lumer." },
-  { id:"roti-boy", nama:"Roti Boy", sub:"Roti Manis", harga:5000, rating:4.8, foto:"Roti Boy.jpg", desc:"Roti manis dengan cita rasa kaya dan lembut." },
-  { id:"abon-gulung", nama:"Roti Abon Gulung", sub:"Roti Manis", harga:5000, rating:4.7, foto:"Roti Abon Gulung.jpg", desc:"Roti gulung lembut dengan abon gurih." },
-  { id:"isi-daging", nama:"Roti Isi Daging", sub:"Roti Manis", harga:5000, rating:4.8, foto:"Roti Isi Daging.jpg", desc:"Isian daging gurih yang mengenyangkan." },
-  { id:"pizza", nama:"Roti Pizza", sub:"Roti Manis", harga:5000, rating:4.9, foto:"Roti Pizza.jpg", desc:"Roti dengan topping ala pizza yang gurih." },
-  { id:"sobek", nama:"Roti Sobek", sub:"Roti Spesial", harga:14000, rating:5.0, foto:"Roti Sobek.jpg", desc:"Roti sobek super lembut untuk dinikmati bersama." },
-  { id:"keju", nama:"Roti Keju", sub:"Roti Manis", harga:5000, rating:4.7, foto:"Roti Keju.jpg", desc:"Isian keju melimpah, gurih dan lembut." },
-  { id:"sosis", nama:"Roti Sosis", sub:"Roti Manis", harga:5000, rating:4.9, foto:"Roti Sosis.jpg", desc:"Roti lembut dengan sosis gurih di dalamnya." },
-  { id:"abon", nama:"Roti Abon", sub:"Roti Manis", harga:5000, rating:4.7, foto:"Roti Abon.jpg", desc:"Roti lembut dengan taburan abon gurih." },
-  { id:"coklat-kacang", nama:"Roti Coklat Topping Kacang", sub:"Roti Manis", harga:5000, rating:4.8, foto:"Roti Coklat Topping Kacang.jpg", desc:"Cokelat manis dengan taburan kacang renyah." },
-  { id:"tawar", nama:"Roti Tawar", sub:"Roti Spesial", harga:12000, rating:4.9, foto:"Roti Tawar.jpg", desc:"Roti tawar premium untuk sarapan keluarga." },
-  { id:"kasur", nama:"Roti Kasur", sub:"Roti Spesial", harga:14000, rating:4.8, foto:"Roti Kasur.jpg", desc:"Empuk dan lezat, selembut kasur." }
+  { id:"pisang-coklat", nama:"Roti Pisang Coklat", sub:"Roti Manis", harga:5000, rating:4.9, foto:"pisang-coklat.jpg", desc:"Perpaduan pisang manis dan cokelat lumer." },
+  { id:"roti-boy", nama:"Roti Boy", sub:"Roti Manis", harga:5000, rating:4.8, foto:"roti-boy.jpg", desc:"Roti manis dengan cita rasa kaya dan lembut." },
+  { id:"abon-gulung", nama:"Roti Abon Gulung", sub:"Roti Manis", harga:5000, rating:4.7, foto:"abon-gulung.jpg", desc:"Roti gulung lembut dengan abon gurih." },
+  { id:"isi-daging", nama:"Roti Isi Daging", sub:"Roti Manis", harga:5000, rating:4.8, foto:"isi-daging.jpg", desc:"Isian daging gurih yang mengenyangkan." },
+  { id:"pizza", nama:"Roti Pizza", sub:"Roti Manis", harga:5000, rating:4.9, foto:"pizza.jpg", desc:"Roti dengan topping ala pizza yang gurih." },
+  { id:"sobek", nama:"Roti Sobek", sub:"Roti Spesial", harga:14000, rating:5.0, foto:"sobek.jpg", desc:"Roti sobek super lembut untuk dinikmati bersama." },
+  { id:"keju", nama:"Roti Keju", sub:"Roti Manis", harga:5000, rating:4.7, foto:"keju.jpg", desc:"Isian keju melimpah, gurih dan lembut." },
+  { id:"sosis", nama:"Roti Sosis", sub:"Roti Manis", harga:5000, rating:4.9, foto:"sosis.jpg", desc:"Roti lembut dengan sosis gurih di dalamnya." },
+  { id:"cream keju", nama:"Roti Cream Keju", sub:"Roti Manis", harga:5000, rating:4.7, foto:"cream-coklat-keju.jpg", desc:"Roti lembut dengan taburan cream keju gurih." },
+  { id:"coklat-kacang", nama:"Roti Coklat Topping Kacang", sub:"Roti Manis", harga:5000, rating:4.8, foto:"coklat-kacang.jpg", desc:"Cokelat manis dengan taburan kacang renyah." },
+  { id:"tawar", nama:"Roti Tawar", sub:"Roti Spesial", harga:12000, rating:4.9, foto:"tawar.jpg", desc:"Roti tawar premium untuk sarapan keluarga." },
+  { id:"donat coklat", nama:"Roti Donat Coklat", sub:"Roti Manis", harga:5000, rating:4.9, foto:"donat-coklat.jpg", desc:"Donat lembut dengan rasa coklat yang menggugah selera." }
 ];
 
 /* Paket Snack Box (sesuai laporan: rincian isi roti + harga per box).
