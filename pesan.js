@@ -1,7 +1,7 @@
 /* TEFA BAKERY - Katalog, keranjang bersama, dan chat WhatsApp */
 
 // GANTI nomor WhatsApp admin TEFA (format: kode negara tanpa +, tanpa 0 di depan)
-const NOMOR_WA = "6285755823704";
+const NOMOR_WA = "6283152771244";  // contoh: 6281234567890 = +62 812-3456-7890
 
 const rupiah = (n) => "Rp " + n.toLocaleString("id-ID");
 const bukaWA = (teks) =>
